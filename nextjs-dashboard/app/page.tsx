@@ -1,7 +1,9 @@
-import Image from "next/image";
+import AIAssitant from "./components/AIInfo";
 
-export default function Home() {
+export default function Home(){
   return (
-   <div>Hello, Next.js!</div>
-  );
+   <main>
+    <AIAssitant />
+   </main>
+  )
 }
